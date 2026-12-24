@@ -8,7 +8,7 @@ I design and build backend applications, develop APIs, and solve real-world engi
 
 My interests include backend architecture, database optimization, distributed systems, and cloud infrastructure. I enjoy understanding how systems work under the hood and building software that is reliable, maintainable, and scalable.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://jamilafzaldev.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://jamil-afzal.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/jamil255/)
 [![Email](https://img.shields.io/badge/EMAIL-CONTACT-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:jamilafzal255@gmail.com)
 
