@@ -98,7 +98,7 @@ I'm always interested in backend engineering, system design, cloud technologies,
 
 [![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jamil255)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/jamil255/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-161B22?style=for-the-badge&logo=vercel&logoColor=white)](https://jamilafzaldev.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-161B22?style=for-the-badge&logo=vercel&logoColor=white)](https://jamil-afzal.vercel.app/)
 [![Email](https://img.shields.io/badge/EMAIL-SAY_HELLO-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:jamilafzal255@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Jamil255&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge)
