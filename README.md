@@ -1,199 +1,112 @@
-<!-- ================= HERO SECTION ================= -->
+# 👋 Hi, I'm Jamil Afzal
 
-<div align="center">
+### Backend Engineer | Node.js · TypeScript · Scalable Systems
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:32106D,100:7C3AED&height=220&section=header&text=JAMIL%20AFZAL&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BACKEND%20ENGINEER%20%7C%20SOFTWARE%20DEVELOPER&descSize=16&descAlignY=58&animation=fadeIn" />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Reliable+Backend+Systems;Designing+Scalable+APIs;Exploring+Distributed+Systems;Turning+Ideas+Into+Software)
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Reliable+Backend+Systems;Designing+Scalable+APIs;Exploring+Distributed+Systems;Turning+Complex+Problems+Into+Solutions" alt="Typing SVG" />
-</a>
+I design and build backend applications, develop APIs, and solve real-world engineering problems.
 
-<br/>
+My interests include backend architecture, database optimization, distributed systems, and cloud infrastructure. I enjoy understanding how systems work under the hood and building software that is reliable, maintainable, and scalable.
 
-<a href="https://jamilafzaldev.netlify.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/jamil255/">
-<img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-</a>
-<a href="mailto:jamilafzal255@gmail.com">
-<img src="https://img.shields.io/badge/LET'S_TALK-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-
-</div>
-
-<br/>
-
-<!-- ================= INTRODUCTION ================= -->
-
-## `01` / THE DEVELOPER
-
-<img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
-
-I'm **Jamil Afzal**, a software developer passionate about building backend systems and solving engineering challenges.
-
-Currently working at **NiftyCode**, developing applications and backend solutions using modern technologies.
-
-My engineering interests revolve around:
-
-- Backend architecture & API engineering
-- Database design & query optimization
-- Distributed systems & scalability
-- Caching, performance & reliability
-- Cloud infrastructure & DevOps
-
-I believe great engineering is not just about writing code. It's about understanding problems, making thoughtful decisions, and building systems that last.
-
-<br clear="right"/>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://jamilafzaldev.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/jamil255/)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:jamilafzal255@gmail.com)
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+## 👨‍💻 About Me
 
-## `02` / TECHNOLOGY ARSENAL
-
-<div align="center">
-
-### BACKEND ENGINEERING
-
-<img src="https://skillicons.dev/icons?i=nodejs,ts,js,nestjs,express,graphql&theme=dark" />
-
-### DATABASES & DATA LAYER
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma&theme=dark" />
-
-### FRONTEND ENGINEERING
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&theme=dark" />
-
-### CLOUD & INFRASTRUCTURE
-
-<img src="https://skillicons.dev/icons?i=docker,aws,linux,nginx,githubactions&theme=dark" />
-
-### DEVELOPMENT WORKFLOW
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" />
-
-</div>
+- 💼 Full Stack Developer at **NiftyCode**.
+- ⚙️ Backend-focused developer working with Node.js and TypeScript.
+- 🏗️ Interested in scalable backend architecture and distributed systems.
+- 🗄️ Experienced with PostgreSQL, MongoDB, Redis, and Prisma ORM.
+- ☁️ Exploring AWS, Docker, Linux, and DevOps practices.
+- 📚 Continuously learning system design and software engineering.
 
 ---
 
-<!-- ================= ENGINEERING ================= -->
+## 🧰 Technology Stack
 
-## `03` / WHAT I BUILD
+### ⚡ Backend Development
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+![Backend](https://skillicons.dev/icons?i=nodejs,ts,js,nestjs,express,graphql&theme=dark)
 
-### ⚡ Backend Systems
+### 🗄️ Databases & Caching
 
-Designing maintainable backend applications, REST APIs, authentication, authorization, and business logic.
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql&theme=dark)
 
-</td>
-<td width="50%" valign="top">
+### 🎨 Frontend Development
 
-### 🗄️ Database Engineering
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,bootstrap&theme=dark)
 
-Working with relational and NoSQL databases, schema design, indexing, query optimization, and caching.
+### ☁️ DevOps & Cloud
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+![DevOps](https://skillicons.dev/icons?i=docker,aws,linux,nginx,githubactions,jenkins&theme=dark)
 
-### 🏗️ System Architecture
+### 🛠️ Tools & Workflow
 
-Exploring modular architecture, multi-tenancy, microservices, and distributed system concepts.
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark)
 
-</td>
-<td width="50%" valign="top">
-
-### ☁️ Infrastructure
-
-Working with Docker, Linux, AWS, CI/CD pipelines, and deployment workflows.
-
-</td>
-</tr>
-</table>
+**Additional technologies:** Fastify, Prisma ORM, TypeORM, Socket.IO, pg-boss, Swagger, Bruno, and Cloudinary.
 
 ---
 
-<!-- ================= CURRENT FOCUS ================= -->
+## ⚙️ Engineering Interests
 
-## `04` / CURRENTLY EXPLORING
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/01-Advanced%20System%20Design-24104F?style=flat-square" />
-<img src="https://img.shields.io/badge/02-Distributed%20Systems-24104F?style=flat-square" />
-<img src="https://img.shields.io/badge/03-DevOps%20%26%20Cloud-24104F?style=flat-square" />
-<img src="https://img.shields.io/badge/04-Machine%20Learning-24104F?style=flat-square" />
-
-</div>
+| Engineering Area | Focus |
+|:---|:---|
+| ⚡ Backend Engineering | REST APIs, authentication, RBAC, business logic |
+| 🗄️ Database Engineering | Schema design, indexing, query optimization |
+| 🚀 Performance Engineering | Redis caching, pagination, API optimization |
+| 🏗️ System Architecture | Modular monoliths, microservices, multi-tenancy |
+| ☁️ Infrastructure | Docker, Linux, CI/CD, AWS |
 
 ---
 
-<!-- ================= GITHUB ANALYTICS ================= -->
+## 🚀 Currently Exploring
 
-## `05` / GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jamil255&show_icons=true&hide_border=true&bg_color=09090F&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jamil255&hide_border=true&background=09090F&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=777777" />
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jamil255&layout=compact&hide_border=true&bg_color=09090F&title_color=A78BFA&text_color=C9D1D9" />
-
-</div>
+![System Design](https://img.shields.io/badge/System_Design-7C3AED?style=flat-square)
+![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-7C3AED?style=flat-square)
+![DevOps](https://img.shields.io/badge/DevOps_&_Cloud-7C3AED?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-7C3AED?style=flat-square)
 
 ---
 
-<!-- ================= ACTIVITY GRAPH ================= -->
+## 📈 GitHub Overview
 
-## `06` / CONTRIBUTION ACTIVITY
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jamil255&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-<div align="center">
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Jamil255&theme=tokyonight&hide_border=true)
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jamil255&bg_color=09090f&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Development%20Journey" />
-
-</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jamil255&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-<!-- ================= CONNECT ================= -->
+## 📊 Contribution Activity
 
-## `07` / LET'S CONNECT
+*Consistency, curiosity, and continuous improvement.*
 
-<div align="center">
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jamil255&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Development%20Journey)
 
-Interested in engineering discussions, backend architecture, interesting projects, and opportunities to build something meaningful.
+---
 
-<br/>
+## 🤝 Let's Connect
 
-<a href="https://github.com/Jamil255">
-<img src="https://img.shields.io/badge/GITHUB-09090F?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/jamil255/">
-<img src="https://img.shields.io/badge/LINKEDIN-09090F?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-</a>
-<a href="https://jamilafzaldev.netlify.app/">
-<img src="https://img.shields.io/badge/WEBSITE-09090F?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" />
-</a>
+### Let's discuss ideas, engineering, and opportunities.
 
-<br/><br/>
+I'm always interested in backend engineering, system design, cloud technologies, and collaborating on meaningful software projects.
 
-<img src="https://komarev.com/ghpvc/?username=Jamil255&label=PROFILE%20VISITORS&color=7C3AED&style=flat-square" />
+[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jamil255)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/jamil255/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-161B22?style=for-the-badge&logo=vercel&logoColor=white)](https://jamilafzaldev.netlify.app/)
+[![Email](https://img.shields.io/badge/EMAIL-SAY_HELLO-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:jamilafzal255@gmail.com)
 
-<br/><br/>
+![Profile Views](https://komarev.com/ghpvc/?username=Jamil255&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge)
 
-### `BUILD. LEARN. OPTIMIZE. REPEAT.`
+---
 
-*Engineering is a continuous journey.*
+### BUILD. LEARN. OPTIMIZE. REPEAT.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:32106D,100:09090F&height=110&section=footer" />
+*Great software isn't just about writing code. It's about solving problems.*
 
-</div>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:32106D,100:0D1117&height=110&section=footer)
